@@ -49,6 +49,7 @@ export const siteConfig = {
       ],
       highlighted: false,
       badge: 'Best for Small Business',
+      cta: 'Get Started',
     },
     professional: {
       name: 'Professional',
@@ -68,6 +69,7 @@ export const siteConfig = {
       ],
       highlighted: false,
       badge: 'Most Popular',
+      cta: 'Get Started',
     },
     custom: {
       name: 'Custom Solution',
@@ -88,6 +90,7 @@ export const siteConfig = {
         'Security hardening',
       ],
       highlighted: false,
+      badge: 'Enterprise',
       cta: 'Chat with us',
     },
   },
